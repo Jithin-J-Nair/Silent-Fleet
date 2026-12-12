@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest one focused change to Silent Fleet
+title: "feat: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Open this issue before a non-trivial pull request. Describe one change. Do not include secrets or personal data.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is hard to understand, missing, or wrong today?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: The smallest change that would address it. Say if it needs a new dependency.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: If the change touches mission facts or media, link the NASA or other source you would cite.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and did not find a duplicate
+          required: true
+        - label: This request does not imply NASA endorsement
+          required: true
